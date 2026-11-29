@@ -1,0 +1,9 @@
+# Dependencies
+node_modules/
+
+# Generated wallets (contain mnemonics!)
+wallets.csv
+addresses.txt
+
+# OS generated files
+.DS_Store
